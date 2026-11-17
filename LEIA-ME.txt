@@ -1,0 +1,13 @@
+MUNDO DA COSTURA — PUBLICAÇÃO NO GITHUB PAGES
+
+1. Extraia este ZIP.
+2. Envie index.html, a pasta assets e .nojekyll para a raiz do repositório.
+3. No GitHub, abra Settings > Pages.
+4. Em Build and deployment, selecione Deploy from a branch.
+5. Selecione a branch main e a pasta / (root), e clique em Save.
+
+O site não exige instalação, npm ou compilação.
+O HTML precisa da pasta assets. Mantenha os nomes e a estrutura das pastas.
+As imagens preservam os arquivos originais, sem recompressão.
+Os caminhos relativos funcionam também em usuario.github.io/repositorio/.
+Links de compra e scripts de rastreamento originais foram mantidos.
